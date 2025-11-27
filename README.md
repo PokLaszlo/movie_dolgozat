@@ -21,3 +21,7 @@ To use the application, follow these steps:
 4. To update an existing movie, use the command `update <id> <title> <director> <release_year> <genre>`.
 5. To delete a movie, use the command `delete <id>`.
 6. To exit the application, use the command `exit`.
+
+### About this doc
+
+This document was created by Windsurf language model. 
